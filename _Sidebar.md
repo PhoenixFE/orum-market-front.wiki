@@ -1,5 +1,5 @@
 ### 컨벤션 👩‍💻
-<a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">
+* <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">
 코딩 컨벤션 및 협업규칙</a>
 
 ### 기술 ⚙️
