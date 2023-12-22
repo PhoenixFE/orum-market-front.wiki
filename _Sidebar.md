@@ -3,5 +3,7 @@
 코딩 컨벤션 및 협업규칙</a>
 
 ### 기술 ⚙️
+<a href="https://github.com/PhoenixFE/orum-market-front/wiki/fileReader%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%ED%95%98%EA%B8%B0-%F0%9F%92%BE"> fileReader로 파일 첨부하기 </a>
+
 ### 트러블슈팅 🛠️
 ### 역할 분담 👩‍👧‍👦
