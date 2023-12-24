@@ -5,7 +5,7 @@
 ### 프로젝트 일정 📆
 
 ### 역할 분담 👩‍👧‍👦
-
+<a href = "https://github.com/PhoenixFE/orum-market-front/wiki/%ED%8C%80-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4">역할분담</a>
 ### 주요 코드 📌
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%A3%BC%EC%9A%94-%EC%BD%94%EB%93%9C-%F0%9F%93%8C">주요코드</a>
 ### 기술 ⚙️
