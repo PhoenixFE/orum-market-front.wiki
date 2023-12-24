@@ -1,9 +1,13 @@
 ### 컨벤션 👩‍💻
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">
 코딩 컨벤션 및 협업규칙</a>
+
 ### 프로젝트 일정 📆
+
 ### 역할 분담 👩‍👧‍👦
+
 ### 주요 코드 
+
 ### 기술 ⚙️
 * <a href="https://github.com/PhoenixFE/orum-market-front/wiki/fileReader%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%ED%95%98%EA%B8%B0-%F0%9F%92%BE"> fileReader로 파일 첨부하기 </a>
 * <a href="https://github.com/PhoenixFE/orum-market-front/wiki/Rebase-Merge-%EC%B6%A9%EB%8F%8C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%F0%9F%94%A7">rebase merge 충돌 해결하기</a>
