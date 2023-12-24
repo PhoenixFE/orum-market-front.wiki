@@ -6,8 +6,8 @@
 
 ### 역할 분담 👩‍👧‍👦
 
-### 주요 코드 
-
+### 주요 코드 📌
+<a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%A3%BC%EC%9A%94-%EC%BD%94%EB%93%9C-%F0%9F%93%8C">주요코드</a>
 ### 기술 ⚙️
 * <a href="https://github.com/PhoenixFE/orum-market-front/wiki/fileReader%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%ED%95%98%EA%B8%B0-%F0%9F%92%BE"> fileReader로 파일 첨부하기 </a>
 * <a href="https://github.com/PhoenixFE/orum-market-front/wiki/Rebase-Merge-%EC%B6%A9%EB%8F%8C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%F0%9F%94%A7">rebase merge 충돌 해결하기</a>
