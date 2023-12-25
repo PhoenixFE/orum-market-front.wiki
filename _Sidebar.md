@@ -2,8 +2,6 @@
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">
 코딩 컨벤션 및 협업규칙</a>
 
-### 프로젝트 일정 📆
-
 ### 역할 분담 👩‍👧‍👦
 <a href = "https://github.com/PhoenixFE/orum-market-front/wiki/%ED%8C%80-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4">역할분담</a>
 ### 주요 코드 📌
