@@ -1,5 +1,11 @@
-### 데일리 스크럼 (리팩토링) 
-<a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-%F0%9F%93%86">데일리스크럼📆</a>
+### 데일리 스크럼 (리팩토링) 📆
+<details>
+<summary>데일리 스크럼 </summary>
+<div markdown="1">
+<a href="https://github.com/PhoenixFE/orum-market-front/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2024%EB%85%84-01%EC%9B%94-02%EC%9D%BC(%ED%99%94)">[데일리스크럼]2024년 01월 02일(화) - </a>
+</div>
+</details>
+
 
 ### 컨벤션 👩‍💻
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">
