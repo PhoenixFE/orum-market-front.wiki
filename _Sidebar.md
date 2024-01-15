@@ -11,6 +11,7 @@
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2024-01%EC%9B%94-10%EC%9D%BC-(%EC%88%98)">2024년 01월 10일(수)</a><br>
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2024-01%EC%9B%94-11%EC%9D%BC-(%EB%AA%A9)">2024년 01월 11일(목)</a><br>
 <a href="https://github.com/PhoenixFE/orum-market-front/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2024%EB%85%84-01%EC%9B%94-12%EC%9D%BC-(%EA%B8%88)">2024년 01월 12일(금)</a><br>
+<a href="https://github.com/PhoenixFE/orum-market-front/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2024%EB%85%84-01%EC%9B%94-15%EC%9D%BC-(%EC%9B%94)">2024년 01월 15일(월)</a><br>
 </div>
 </details>
 
